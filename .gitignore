@@ -1,0 +1,13 @@
+content/
+# Virtual environments
+.venv/
+
+
+# Data artifacts (large / generated)
+data/processed/
+reports/*.json
+reports/*.csv
+reports/*.md
+
+# other files
+plan.md
